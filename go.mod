@@ -1,11 +1,11 @@
 module github.com/hafenkran/gocantile
 
-go 1.23
+go 1.23.0
 
 require (
 	github.com/atombender/go-jsonschema v0.20.0
 	github.com/everystreet/go-proj/v8 v8.0.0
-	github.com/paulmach/orb v0.12.0
+	github.com/paulmach/orb v0.13.0
 	github.com/santhosh-tekuri/jsonschema/v5 v5.3.1
 )
 
